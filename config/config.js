@@ -5,7 +5,7 @@ module.exports = {
         username: process.env.DB_USER,
         password: process.env.DB_PASSWORD,
         database: process.env.DB_NAME,
-        host: process.env.DB_HOST,
+        host: process.env.DB_HOST_LOC,
         dialect: "mysql",
         port: process.env.DB_PORT || 3306
     },
@@ -20,7 +20,7 @@ module.exports = {
         username: process.env.DB_USER,
         password: process.env.DB_PASSWORD,
         database: process.env.DB_NAME + "_prod",
-        host: process.env.DB_HOST || "mysql",
+        host: process.env.DB_HOST_LOC,
         dialect: 'mysql',
         port: process.env.DB_PORT || 3306
     }
